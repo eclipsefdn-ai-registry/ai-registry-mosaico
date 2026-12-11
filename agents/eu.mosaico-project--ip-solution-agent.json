@@ -1,6 +1,6 @@
 {
   "agentId": "eu.mosaico-project/ip-solution-agent",
-  "date": "2026-08-07",
+  "date": "2026-12-11",
   "source": {
     "url": "https://gitlab.eclipse.org/eclipse-research-labs/mosaico-project/mosaico-ip-agent/-/raw/main/src/mosaico_ip_agent/agent_card.json"
   },
@@ -9,7 +9,7 @@
       "tool": "mosaico",
       "config": {
         "image": "registry.eclipse.org/eclipse-research-labs/mosaico-project/mosaico-ip-agent",
-        "tag": "0.2.3",
+        "tag": "0.4.0",
         "port": 9000,
         "env": {
           "LLM_API_BASE": "http://ollama:11434",
